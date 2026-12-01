@@ -21,7 +21,7 @@ on:
       DEVICE_TREE:
         description: 'Unified Device Tree'
         required: true
-        default: 'https://github.com/dopaemon/TWRP-device_xiaomi_sm8475'
+        default: 'https://github.com/dopaemon/TWRP-device_xiaomi_sm8450'
       DEVICE_TREE_BRANCH:
         description: 'Device Tree Branch'
         required: true
